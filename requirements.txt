@@ -1,0 +1,6 @@
+Flask
+PyMuPDF
+pdfplumber
+camelot-py
+tkcalendar
+tabulate
