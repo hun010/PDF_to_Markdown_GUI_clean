@@ -1,0 +1,8 @@
+Deals_Folder/
+output_markdown/
+metadata.json
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
